@@ -10,7 +10,7 @@ struct node {
 struct node *head[20];
 int count = 0;
 
-// Find the representative of a set
+
 struct node *findset(int x) {
     int i;
     struct node *t;
@@ -22,7 +22,7 @@ struct node *findset(int x) {
     return NULL;
 }
 
-// Create a new set
+
 void makeset(int x) {
     if (findset(x) != NULL) {
         printf("Element already exists\n");
@@ -36,7 +36,7 @@ void makeset(int x) {
     printf("Set created successfully\n");
 }
 
-// Union of two sets
+
 void unionset(int a, int b) {
     struct node *s1, *s2, *t;
     s1 = findset(a);
@@ -64,7 +64,7 @@ void unionset(int a, int b) {
     printf("Union successful\n");
 }
 
-// Display set
+
 void display(int x) {
     struct node *r, *t;
     r = findset(x);
